@@ -1,0 +1,7 @@
+{
+  "name": "Garments Factory Manager v3",
+  "description": "A comprehensive management tool for garment factories to track production, artisan accounts, and staff payments.",
+  "version": "3.0.0",
+  "author": "Factory Manager Team",
+  "requestFramePermissions": []
+}
